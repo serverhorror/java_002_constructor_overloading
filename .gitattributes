@@ -1,0 +1,106 @@
+# Based on the Common and Java templates from
+# https://github.com/gitattributes/gitattributes
+
+# Auto-detect text files and perform LF normalization.
+* text=auto
+
+# Java and related source files.
+*.java       text diff=java
+*.kt         text diff=kotlin
+*.groovy     text diff=java
+*.scala      text diff=java
+*.gradle     text diff=java
+*.gradle.kts text diff=kotlin
+
+# Common project text files.
+*.css        text diff=css
+*.scss       text diff=css
+*.sass       text
+*.htm        text diff=html
+*.html       text diff=html
+*.js         text
+*.mjs        text
+*.cjs        text
+*.jsp        text
+*.jspf       text
+*.jspx       text
+*.properties text
+*.xml        text
+*.json       text
+*.toml       text
+*.yaml       text
+*.yml        text
+*.md         text diff=markdown
+*.mdx        text diff=markdown
+*.txt        text
+*.csv        text eol=crlf
+*.tsv        text
+
+# Scripts and Gradle wrapper launchers.
+*.bash       text eol=lf
+*.fish       text eol=lf
+*.ksh        text eol=lf
+*.sh         text eol=lf
+*.zsh        text eol=lf
+gradlew      text eol=lf
+*.bat        text eol=crlf
+*.cmd        text eol=crlf
+*.ps1        text eol=crlf
+
+# Documents.
+*.doc        diff=astextplain
+*.DOC        diff=astextplain
+*.docx       diff=astextplain
+*.DOCX       diff=astextplain
+*.dot        diff=astextplain
+*.DOT        diff=astextplain
+*.pdf        diff=astextplain
+*.PDF        diff=astextplain
+*.rtf        diff=astextplain
+*.RTF        diff=astextplain
+*.epub       diff=astextplain
+
+# Images and other binary assets.
+*.png        binary
+*.jpg        binary
+*.jpeg       binary
+*.gif        binary
+*.tif        binary
+*.tiff       binary
+*.ico        binary
+*.eps        binary
+*.class      binary
+*.dll        binary
+*.ear        binary
+*.jar        binary
+*.so         binary
+*.war        binary
+*.jks        binary
+
+# Archives.
+*.7z         binary
+*.bz         binary
+*.bz2        binary
+*.bzip2      binary
+*.gz         binary
+*.lz         binary
+*.lzma       binary
+*.rar        binary
+*.tar        binary
+*.taz        binary
+*.tbz        binary
+*.tbz2       binary
+*.tgz        binary
+*.tlz        binary
+*.txz        binary
+*.xz         binary
+*.Z          binary
+*.zip        binary
+*.zst        binary
+
+# Preserve patch files exactly.
+*.patch      -text
+
+# Exclude repository metadata from exported archives.
+.gitattributes export-ignore
+.gitignore     export-ignore

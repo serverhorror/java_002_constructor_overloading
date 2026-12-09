@@ -11,6 +11,25 @@
 </details>
 <!-- markdownlint-enable MD033 -->
 
+## Running the Unit Tests
+
+The project includes executable tests for the required fields, constructors, getters,
+and setters.
+
+On Windows:
+
+```powershell
+.\gradlew.bat test
+```
+
+On Unix-like systems:
+
+```shell
+./gradlew test
+```
+
+The test report is generated in `build/reports/tests/test/index.html`.
+
 ## Objective
 
 Understand Java constructor overloading, attribute data types, object initialization, and constructor signature rules.
