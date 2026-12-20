@@ -193,3 +193,6 @@ gradle-app.setting
 *.hprof
 
 # End of https://www.toptal.com/developers/gitignore/api/java,bluej,maven,gradle,intellij
+
+## Custom
+bin/
